@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Abdul Rehman | AI Backend Engineer</title>
+    <meta name="description" content="Portfolio of Muhammad Abdul Rehman - AI Backend Engineer specializing in RAG, Agentic AI, and Computer Vision.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0a0a0a',
+                        card: '#161616',
+                        accent: '#3b82f6', 
+                        neon: '#60a5fa',
+                        whatsapp: '#25D366'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass { background: rgba(22, 22, 22, 0.7); backdrop-filter: blur(10px); }
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .skill-badge {
+            @apply px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs font-medium text-gray-300;
+        }
+        section { padding: 80px 0; }
+    </style>
+</head>
+<body class="bg-dark text-gray-200 font-sans">
+
+    <nav class="fixed w-full z-50 glass border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="text-xl font-display font-bold gradient-text tracking-tighter">MAR.AI</div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#about" class="hover:text-accent transition">About</a>
+                    <a href="#services" class="hover:text-accent transition">Services</a>
+                    <a href="#projects" class="hover:text-accent transition">Projects</a>
+                    <a href="#experience" class="hover:text-accent transition">Experience</a>
+                    <a href="#contact" class="hover:text-accent transition">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-400 hover:text-white">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden glass border-b border-gray-800 px-4 py-4 space-y-2">
+            <a href="#about" class="block py-2">About</a>
+            <a href="#services" class="block py-2">Services</a>
+            <a href="#projects" class="block py-2">Projects</a>
+            <a href="#contact" class="block py-2">Contact</a>
+        </div>
+    </nav>
+
+    <header class="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-accent rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-20 right-10 w-72 h-72 bg-purple-600 rounded-full blur-[120px]"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-4 text-center z-10">
+            <h2 class="text-accent font-mono mb-4 tracking-widest uppercase text-sm animate-pulse">Available for AI Development</h2>
+            <h1 class="text-5xl md:text-7xl font-display font-bold text-white mb-6">
+                Muhammad <span class="gradient-text">Abdul Rehman</span>
+            </h1>
+            <p class="text-xl text-gray-400 mb-8 max-w-2xl mx-auto leading-relaxed">
+                AI Backend Engineer specializing in <strong>Agentic Workflows</strong>, <strong>RAG Systems</strong>, and <strong>Deep Learning</strong>. Building the backbone of the next generation of intelligent systems.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#projects" class="px-8 py-3 bg-accent hover:bg-blue-600 text-white font-semibold rounded-lg transition transform hover:-translate-y-1">
+                    View My Work
+                </a>
+                <a href="#contact" class="px-8 py-3 border border-gray-700 hover:border-accent text-white font-semibold rounded-lg transition">
+                    Let's Talk
+                </a>
+            </div>
+            
+            <div class="mt-12 flex justify-center space-x-8 text-2xl text-gray-500">
+                <a href="https://github.com/MuhammadAbdulrehman-bit" target="_blank" class="hover:text-white transition" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/muhammad-abdul-rehman-0bb2b02aa/" target="_blank" class="hover:text-white transition" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:muhammadabdulrehmansalahuddin@gmail.com" class="hover:text-white transition" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://api.whatsapp.com/send/?phone=923347733711&text&type=phone_number&app_absent=0" target="_blank" class="hover:text-whatsapp transition" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="bg-card/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-display font-bold text-white mb-6">About Me</h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed text-lg">
+                        I am a dedicated AI student and developer currently pursuing a BS in Artificial Intelligence. My focus lies at the intersection of robust backend architecture and cutting-edge Generative AI. 
+                    </p>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        From engineering high-accuracy BERT phishing detectors to architecting multimodal Agents with RAG integration, I bridge the gap between academic research and production-ready AI solutions.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <div class="p-4 bg-dark rounded-lg border border-gray-800">
+                            <span class="block text-2xl font-bold text-accent">BS AI</span>
+                            <span class="text-xs text-gray-500 uppercase tracking-wider">Education</span>
+                        </div>
+                        <div class="p-4 bg-dark rounded-lg border border-gray-800">
+                            <span class="block text-2xl font-bold text-accent">99.4%</span>
+                            <span class="text-xs text-gray-500 uppercase tracking-wider">Model Accuracy</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-6">Technical Arsenal</h4>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <p class="text-accent font-mono text-sm mb-3"># Frameworks</p>
+                            <ul class="space-y-2 text-gray-400 text-sm">
+                                <li><i class="fas fa-check text-accent mr-2"></i> LangChain / LangGraph</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> PyTorch / TensorFlow</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> Keras / Scikit-learn</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> YOLOv8</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="text-accent font-mono text-sm mb-3"># Core Skills</p>
+                            <ul class="space-y-2 text-gray-400 text-sm">
+                                <li><i class="fas fa-check text-accent mr-2"></i> RAG / Agent AI</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> Multimodal GenAI</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> Data Engineering</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> Computer Vision</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-display font-bold text-white mb-12">Core Specializations</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 bg-card border border-gray-800 rounded-2xl hover:border-accent transition group">
+                    <i class="fas fa-brain text-4xl text-accent mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Machine & Deep Learning</h4>
+                    <p class="text-gray-400 text-sm">Designing and training neural networks (CNN, FNN) and predictive models using Scikit-learn and TensorFlow.</p>
+                </div>
+                <div class="p-8 bg-card border border-gray-800 rounded-2xl hover:border-accent transition group">
+                    <i class="fas fa-eye text-4xl text-accent mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Computer Vision</h4>
+                    <p class="text-gray-400 text-sm">Real-time object detection (YOLO), image classification, and mask detection systems.</p>
+                </div>
+                <div class="p-8 bg-card border border-gray-800 rounded-2xl hover:border-accent transition group">
+                    <i class="fas fa-robot text-4xl text-accent mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Agent Workflows</h4>
+                    <p class="text-gray-400 text-sm">Architecting autonomous AI agents using LangGraph for complex task reasoning and execution.</p>
+                </div>
+                <div class="p-8 bg-card border border-gray-800 rounded-2xl hover:border-accent transition group">
+                    <i class="fas fa-database text-4xl text-accent mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Data Engineering</h4>
+                    <p class="text-gray-400 text-sm">Building automated ETL pipelines, data cleaning, and high-quality dataset annotation for YOLO.</p>
+                </div>
+                <div class="p-8 bg-card border border-gray-800 rounded-2xl hover:border-accent transition group">
+                    <i class="fas fa-chart-line text-4xl text-accent mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Data Analysis</h4>
+                    <p class="text-gray-400 text-sm">Transforming raw data into actionable insights using Pandas, Matplotlib, and SQL.</p>
+                </div>
+                <div class="p-8 bg-card border border-gray-800 rounded-2xl hover:border-accent transition group">
+                    <i class="fas fa-microchip text-4xl text-accent mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">RAG Systems</h4>
+                    <p class="text-gray-400 text-sm">Developing retrieval-augmented generation tools for specific domain knowledge retrieval.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="bg-card/50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-3xl font-display font-bold text-white mb-12 text-center">Work Experience</h3>
+            <div class="space-y-8">
+                <div class="relative pl-8 border-l-2 border-accent">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 bg-accent rounded-full"></div>
+                    <div class="mb-2 flex flex-wrap justify-between items-center">
+                        <h4 class="text-xl font-bold text-white">AI Backend Engineer</h4>
+                        <span class="text-accent font-mono text-sm">PM Accelerator, New York</span>
+                    </div>
+                    <ul class="space-y-3 text-gray-400 list-disc list-inside text-sm leading-relaxed">
+                        <li>Architected and deployed scalable backend services for AI-driven features in a cross-functional team.</li>
+                        <li>Engineered robust APIs for seamless integration between AI models and front-end interfaces.</li>
+                        <li>Optimized backend workflows ensuring high reliability and low-latency responses.</li>
+                        <li>Implemented automated data pipelines for efficient model training and real-time inference.</li>
+                    </ul>
+                </div>
+                <div class="relative pl-8 border-l-2 border-gray-800">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 bg-gray-800 rounded-full"></div>
+                    <div class="mb-2 flex flex-wrap justify-between items-center">
+                        <h4 class="text-xl font-bold text-white">VP of AI Innovation Society</h4>
+                        <span class="text-gray-500 font-mono text-sm">Student Leadership</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Overseeing strategic initiatives, managing project teams, and organizing "Future Intellica" to promote AI literacy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-display font-bold text-white mb-12 text-center">Featured AI Projects</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-card rounded-2xl overflow-hidden border border-gray-800 hover:border-accent transition">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl font-bold text-white">Multimodal Food Assistant</h4>
+                            <a href="https://github.com/MuhammadAbdulrehman-bit/AI-Nutritino-Assistant" target="_blank" class="text-gray-500 hover:text-white"><i class="fab fa-github text-xl"></i></a>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6">LLAVA-based agent that analyzes food images for calories and recipes, featuring a RAG system for Pakistani cuisine.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-badge">LLAVA</span><span class="skill-badge">RAG</span><span class="skill-badge">Agent AI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-card rounded-2xl overflow-hidden border border-gray-800 hover:border-accent transition">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl font-bold text-white">Meeting Minutes & Q&A</h4>
+                            <a href="https://github.com/MuhammadAbdulrehman-bit" target="_blank" class="text-gray-500 hover:text-white"><i class="fab fa-github text-xl"></i></a>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6">Powered by Mistral 7B, this agent converts audio into structured minutes and allows instant contextual Q&A.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-badge">Mistral 7B</span><span class="skill-badge">Whisper</span><span class="skill-badge">NLP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-card rounded-2xl overflow-hidden border border-gray-800 hover:border-accent transition">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl font-bold text-white">BERT Phishing Detector</h4>
+                            <a href="https://github.com/MuhammadAbdulrehman-bit" target="_blank" class="text-gray-500 hover:text-white"><i class="fab fa-github text-xl"></i></a>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6">High-precision security tool achieving 99.4% accuracy in identifying malicious content with a PyQt6 interface.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-badge">BERT</span><span class="skill-badge">Transformers</span><span class="skill-badge">PyQt6</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-card rounded-2xl overflow-hidden border border-gray-800 hover:border-accent transition">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl font-bold text-white">YOLOv8 Mask Detection</h4>
+                            <a href="https://github.com/MuhammadAbdulrehman-bit/Face-Mask-Detection-YOLOv11n-with-Web-App" target="_blank" class="text-gray-500 hover:text-white"><i class="fab fa-github text-xl"></i></a>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6">Real-time computer vision system with timestamped capture to monitor safety compliance.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-badge">YOLOv8</span><span class="skill-badge">OpenCV</span><span class="skill-badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="bg-accent/10 border border-accent/20 rounded-3xl p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-3xl font-display font-bold text-white mb-6">Let's Build Something Intelligent</h3>
+                        <p class="text-gray-400 mb-8">Currently open to freelance opportunities and AI research collaborations.</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-10 h-10 bg-accent/20 rounded-full flex items-center justify-center text-accent">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <span class="text-gray-300">+92 3347733711</span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-10 h-10 bg-accent/20 rounded-full flex items-center justify-center text-accent">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <span class="text-gray-300">muhammadabdulrehmansalahuddin@gmail.com</span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <a href="https://api.whatsapp.com/send/?phone=923347733711&text&type=phone_number&app_absent=0" target="_blank" class="hover:text-whatsapp transition flex items-center space-x-4 group">
+                                    <div class="w-10 h-10 bg-whatsapp/20 rounded-full flex items-center justify-center text-whatsapp group-hover:bg-whatsapp group-hover:text-white transition">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <span class="text-gray-300">WhatsApp Me</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Name" class="w-full bg-dark border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent text-white">
+                        <input type="email" placeholder="Email" class="w-full bg-dark border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent text-white">
+                        <textarea placeholder="Message" rows="4" class="w-full bg-dark border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent text-white"></textarea>
+                        <button class="w-full py-3 bg-accent hover:bg-blue-600 text-white font-bold rounded-lg transition">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-gray-900 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 Muhammad Abdul Rehman. Built with Tailwind CSS & Gemini AI.</p>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
